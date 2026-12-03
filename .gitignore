@@ -1,2 +1,6 @@
+**/*.exe
+**/*.py
 **/input.txt
+**/tempCodeRunnerFile.py
+**/tempCodeRunnerFile.cpp
 .vscode
